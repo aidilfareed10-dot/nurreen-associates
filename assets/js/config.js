@@ -4,6 +4,6 @@
    Both are safe to publish: access is controlled by row-level security in supabase/setup.sql.
    While empty, the site runs in local demo mode (data stays in this browser only). */
 window.NA_CONFIG = {
-  supabaseUrl: '',
-  supabaseKey: '',
+  supabaseUrl: 'https://wtvgtxemwwokwdglgult.supabase.co',
+  supabaseKey: 'sb_publishable_Z6OkKgxI3c1dJaHdcpuZGw_uEglqQwV',
 };
